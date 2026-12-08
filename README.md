@@ -43,7 +43,8 @@
       </p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="[YOUR_IMAGE_OR_GIF_URL]" alt="About me" width="100%" />
+      <img src="<img width="960" height="1050" alt="AS" src="https://github.com/user-attachments/assets/08822cd1-35a1-4ab8-9fc1-893bcf2aab03" />
+" alt="About me" width="100%" />
     </td>
   </tr>
 </table>
@@ -70,7 +71,7 @@
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=661-AnkitaSingha&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=EF93C4&hide_border=true&title_color=FF69B4" alt="Contribution Graph" width="95%" />
+<img src="https://ghchart.rshah.org/EF93C4/661-AnkitaSingha" alt="Contribution Graph" width="95%" />
 
 </div>
 
