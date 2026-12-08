@@ -9,7 +9,7 @@
 # 🌸 Hey there, I'm Ankita Singha 🌸
 
 <a href="https://github.com/661-AnkitaSingha">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&height=50&lines=[YOUR_TITLE_OR_ROLE];[YOUR_SECOND_TAGLINE];[YOUR_THIRD_TAGLINE]" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&height=50&lines=[Aspiring Software Engineer];[AI & Machine Learning Enthusiast];[Building Ideas Into Reality]" alt="Typing SVG" />
 </a>
 
 <br>
