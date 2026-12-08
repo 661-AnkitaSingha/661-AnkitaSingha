@@ -28,25 +28,16 @@
 
 </div>
 
-<table align="center" width="100%" border="0">
-  <tr>
-    <td width="65%" valign="middle">
-      <p>
-        👋 Hi! I'm <b>Ankita Singha</b>, a <b>[YOUR_ROLE]</b> based in <b>[YOUR_LOCATION]</b>.
-      </p>
-      <p>
-        🔭 I'm currently working on <b>[CURRENT_PROJECT]</b><br>
-        🌱 I'm learning <b>[CURRENTLY_LEARNING]</b><br>
-        🤝 I'm looking to collaborate on <b>[COLLABORATION_INTERESTS]</b><br>
-        💬 Ask me about <b>[TOPICS_YOU_CAN_HELP_WITH]</b><br>
-        ⚡ Fun fact: <b>[YOUR_FUN_FACT]</b>
-      </p>
-    </td>
-    <td width="45%" align="center" valign="middle">
-    </td>
-  </tr>
-</table>
+<img align="right" src="https://raw.githubusercontent.com/661-AnkitaSingha/661-AnkitaSingha/main/profile.jpg" alt="Ankita Singha" width="220" />
+👋 Hi! I'm Ankita Singha, a B.Tech AI & ML Student and Aspiring Software Developer based in Jamshedpur, India.
 
+🔭 I'm currently working on Full-Stack Web Development Projects and Healthcare Tech Solutions
+🌱 I'm learning Backend Development, Java, Data Structures & Algorithms, and Machine Learning
+🤝 I'm looking to collaborate on AI/ML Projects, Web Development, and Open-Source Projects
+💬 Ask me about HTML, CSS, JavaScript, React.js, and Frontend Development
+⚡ Fun fact: I'm passionate about using AI to solve real-world problems, especially in healthcare!
+
+<br clear="right">
 <br>
 
 <div align="center">
