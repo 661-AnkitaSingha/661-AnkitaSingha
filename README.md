@@ -26,8 +26,6 @@
 ## 💖 About Me
 
 </div>
-
-<img align="right" src="https://raw.githubusercontent.com/661-AnkitaSingha/661-AnkitaSingha/main/profile.jpg" alt="Ankita Singha" width="220" />
 👋 Hi! I'm Ankita Singha, a B.Tech AI & ML Student and Aspiring Software Developer based in Jamshedpur, India.
 
 🔭 I'm currently working on Full-Stack Web Development Projects and Healthcare Tech Solutions
