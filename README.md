@@ -132,22 +132,10 @@ jobs:
 
 ## 💌 Let's Connect
 
-<a href="https://linkedin.com/in/[YOUR_LINKEDIN]">
+<a href="https://www.linkedin.com/in/ankita-singha-72a3a3349">
   <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://x.com/[YOUR_X_HANDLE]">
-  <img src="https://img.shields.io/badge/X-EF93C4?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-</a>
-<a href="https://instagram.com/[YOUR_INSTAGRAM]">
-  <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://tiktok.com/@[YOUR_TIKTOK]">
-  <img src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
-</a>
-<a href="https://youtube.com/@[YOUR_YOUTUBE]">
-  <img src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-</a>
-<a href="mailto:[YOUR_EMAIL]">
+<a href="mailto:[ankitasingha3599@gmail.comm]">
   <img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
