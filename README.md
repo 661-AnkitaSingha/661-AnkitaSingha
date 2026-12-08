@@ -42,9 +42,7 @@
         ⚡ Fun fact: <b>[YOUR_FUN_FACT]</b>
       </p>
     </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="<img width="960" height="1050" alt="AS" src="https://github.com/user-attachments/assets/08822cd1-35a1-4ab8-9fc1-893bcf2aab03" />
-" alt="About me" width="100%" />
+    <td width="45%" align="center" valign="middle">
     </td>
   </tr>
 </table>
@@ -71,7 +69,7 @@
 
 <br><br>
 
-<img src="https://ghchart.rshah.org/EF93C4/661-AnkitaSingha" alt="Contribution Graph" width="95%" />
+<img src="https://ghchart.rshah.org/EF93C7/661-AnkitaSingha" alt="Contribution Graph" width="95%" />
 
 </div>
 
